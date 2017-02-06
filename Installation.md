@@ -1,5 +1,3 @@
-##Installation
-
 ###Preparing the Installation Medium
 Newt OS is available as an ISO image download from [newt-os.github.io](https://newt-os.github.io/Download.html).  To install Newt OS, first burn the ISO file to a DVD or flash drive (at least 2GB). Using a USB for installation is recommended, as it will provide faster installation, but a DVD will work just fine.
 
